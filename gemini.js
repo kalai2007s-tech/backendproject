@@ -1,6 +1,6 @@
 const { GoogleGenAI } =require( "@google/genai");
-const { text } = require("telegraf/typings/button");
-
+// const { Telegraf, Markup } = require('telegraf');
+const { Telegraf, Markup } = require('telegraf');
 let callai=async(query)=>{
     try{const ai = new GoogleGenAI({ apiKey:process.env.APIKEYSECE });
 const interaction = await ai.interactions.create({
